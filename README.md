@@ -1,10 +1,14 @@
 # Ethereum Validator Queue MCP
 
-An MCP server that tracks Ethereum’s validator activation and exit queues in real time, enabling AI agents to monitor staking dynamics and network participation trends.
+An MCP server that tracks Ethereum's validator activation and exit queues in real time, enabling AI agents to monitor staking dynamics and network participation trends.
 
 ![GitHub License](https://img.shields.io/github/license/kukapay/ethereum-validator-queue-mcp) 
 ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
+
+<a href="https://glama.ai/mcp/servers/@kukapay/ethereum-validator-queue-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kukapay/ethereum-validator-queue-mcp/badge" alt="ethereum-validator-queue-mcp MCP server" />
+</a>
 
 ## Features
 
@@ -125,4 +129,3 @@ Below are examples of natural language prompts you might use in an MCP-compatibl
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
