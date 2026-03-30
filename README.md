@@ -15,6 +15,10 @@ An MCP server that tracks Ethereum’s validator activation and exit queues in r
 - **Prompt**:
   - `analyze_queue`: A reusable prompt template for LLMs to analyze validator queue trends, including staking demand, impact on ETH price, and network security.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-ethereum-validator-queue-mcp).
+
 ## Installation
 
 ### Prerequisites
